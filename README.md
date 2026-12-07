@@ -43,3 +43,8 @@ Email syntax is checked during import, but no mailbox or deliverability verifica
 PostgreSQL and model data persist in Docker volumes. The app has no authentication and is designed only for local use; ports are bound to localhost. Do not expose it publicly without adding authentication, privacy protections, and deployment hardening. No external SMTP server is configured. The app does not find founder emails, independently verify mailboxes, send real outreach, monitor replies, or schedule follow-ups.
 
 The backend runs Alembic migrations on startup. To inspect the API schema, visit http://localhost:8000/docs. For a local Python development setup, install `backend/requirements.txt`, set `DATABASE_URL`, run `alembic upgrade head` from `backend`, then start `uvicorn app:app`. The frontend uses `BACKEND_URL` to proxy `/api` requests.
+
+<img width="1892" height="874" alt="Screenshot 2026-12-07 133352" src="https://github.com/user-attachments/assets/8716c1ed-d129-4e26-95b4-39581e9451ea" />
+<img width="1920" height="876" alt="Screenshot 2026-12-07 133332" src="https://github.com/user-attachments/assets/d1da76e3-8e0d-49a7-abe7-d7277dc707d7" />
+
+
