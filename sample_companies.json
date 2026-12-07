@@ -1,0 +1,755 @@
+{
+  "schema_version": "1.0",
+  "companies": [
+    {
+      "name": "Groww",
+      "website": "https://groww.in",
+      "founders": [
+        {
+          "name": "Lalit Keshre",
+          "email": {
+            "address": "lalit.keshre@groww.in",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "valid",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; this does not establish ownership of the email address."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address not found."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Blinkit",
+      "website": null,
+      "founders": [
+        {
+          "name": "Saurabh Kumar",
+          "email": {
+            "address": "saurabh.kumar2@grofers.com",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "valid",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported not found."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported not found."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Meesho",
+      "website": null,
+      "founders": [
+        {
+          "name": "Vidit Aatrey",
+          "email": {
+            "address": "vidit.aatrey@meesho.com",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "valid",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported not found."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported not found."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Rapido",
+      "website": null,
+      "founders": [
+        {
+          "name": "Pavan Guntupalli",
+          "email": {
+            "address": "pavan@rapido.bike",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "mixed",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "invalid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "invalid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported not found."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported not found."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lab0",
+      "website": null,
+      "founders": [
+        {
+          "name": "Sujay Srivastava",
+          "email": {
+            "address": "sujay@labO.ai",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "mixed",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "invalid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported not found."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported not found."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Clueso",
+      "website": null,
+      "founders": [
+        {
+          "name": "Akash Anand",
+          "email": {
+            "address": "akash@clueso.io",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "valid",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "verified",
+                  "supports": [
+                    "email_address"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported found and verified; founder-company association was not specified."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "verified",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported found and verified; the specific verified claim was not provided."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "DrDroid",
+      "website": null,
+      "founders": [
+        {
+          "name": "Dipesh Mittal",
+          "email": {
+            "address": "dipesh@drdroid.io",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "valid",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported found but not marked verified."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported not found."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kaagaz",
+      "website": null,
+      "founders": [
+        {
+          "name": "Gaurav Shrishrimal",
+          "email": {
+            "address": "gaurav@kaagaz.app",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "mixed",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "invalid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported not found."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported found but not marked verified."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bolna",
+      "website": null,
+      "founders": [
+        {
+          "name": "Prateek Sachan",
+          "email": {
+            "address": "prateek@bolna.dev",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "valid",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported found but not marked verified."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported not found."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Optifye",
+      "website": null,
+      "founders": [
+        {
+          "name": "Kushal Mohta",
+          "email": {
+            "address": "kushal@optifye.ai",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "valid",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported not found."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported not found."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Adalat AI",
+      "website": null,
+      "founders": [
+        {
+          "name": "Utkarsh Saxena",
+          "email": {
+            "address": "utkarsh@adalat.ai",
+            "source": "Apollo",
+            "deliverability": {
+              "overall_status": "mixed",
+              "checks": [
+                {
+                  "provider": "Hunter",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "ZeroBounce",
+                  "status": "valid",
+                  "checked_at": null,
+                  "notes": null
+                },
+                {
+                  "provider": "NeverBounce",
+                  "status": "invalid",
+                  "checked_at": null,
+                  "notes": null
+                }
+              ]
+            },
+            "identity_accuracy": {
+              "overall_status": "unconfirmed",
+              "evidence": [
+                {
+                  "source_type": "company_website",
+                  "status": "verified",
+                  "supports": [
+                    "founder_name",
+                    "company_domain"
+                  ],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Founder name and company domain reported as verified; email ownership is not established by this evidence."
+                },
+                {
+                  "source_type": "linkedin",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Email address reported not found."
+                },
+                {
+                  "source_type": "public_interview_or_article",
+                  "status": "not_found",
+                  "supports": [],
+                  "url": null,
+                  "checked_at": null,
+                  "notes": "Interview or article reported not found."
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
